@@ -1,0 +1,6 @@
+{
+  "name": "TechTutorials.net - Free Computer & Technology Tutorials",
+  "description": "Comprehensive, interactive free computer tutorials covering AI, Linux, Windows 11, virtualization, hardware engineering, programming, and homelab systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
